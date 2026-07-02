@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,8 +8,9 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
 </head>
+
 <body>
-    
+
     <header class="header">
         <a href="#" class="logo"><span>Jalakam Akshaya</span></a>
 
@@ -28,14 +30,16 @@
 
         </ul>
         <i class="fa-solid fa-bars" id="menu-icon"></i>
-        <a class="visit-btn" href="https://github.com/" target="_blank" rel="noopener noreferrer">Visit Github</a>
+        <a class="visit-btn" href="https://github.com/akshaya-j16" target="_blank">
+            Visit GitHub
+        </a>
 
     </header>
 
     <!-- About section  -->
     <section id="about" class="about">
         <div class="about-container">
-            <img src="icon.webp" alt="">
+            <img src="assets/images/me.jpeg" alt="">
             <div class="info-box">
 
                 <div class="text">
@@ -50,9 +54,15 @@
                 </div>
 
                 <div class="socials">
-                    <i class="fa-brands fa-github"></i>
-                    <i class="fa-brands fa-linkedin"></i>
+                    <a href="https://github.com/akshaya-j16" target="_blank">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+
+                    <a href="YOUR_LINKEDIN_URL" target="_blank">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
                 </div>
+
             </div>
         </div>
     </section>
@@ -100,9 +110,10 @@
         <div class="projects-grid">
 
             <div class="project-card">
-                <img src="project1.png" alt="project imagee">
+                <img src="assets/images/tic.PNG" alt="project imagee">
                 <h3>Tic-Tac-Toe Game</h3>
-                <p>Created a classic Tic-Tac-Toe game where two players can play in turns. The application includes winner detection, game reset functionality, and an interactive user interface.</p>
+                <p>Created a classic Tic-Tac-Toe game where two players can play in turns. The application includes
+                    winner detection, game reset functionality, and an interactive user interface.</p>
                 <div class="btn-group">
                     <div class="btn">Live Demo</div>
                     <div class="btn">Github Repo</div>
@@ -110,9 +121,10 @@
             </div>
 
             <div class="project-card">
-                <img src="project1.png" alt="project imagee">
-                <h3>Weather Application</h3>
-                <p>Created a weather application that retrieves real-time weather information using a public API. Users can search for any city to view temperature, humidity, and weather conditions.</p>
+                <img src="assets/images/ecom.jpg" alt="project imagee">
+                <h3>Ecommerce Website</h3>
+                <p>Created a responsive e-commerce website with product listings, shopping cart functionality, and a
+                    checkout process.</p>
                 <div class="btn-group">
                     <div class="btn">Live Demo</div>
                     <div class="btn">Github Repo</div>
@@ -120,26 +132,90 @@
             </div>
 
             <div class="project-card">
-                <img src="project1.png" alt="project imagee">
-                <h3>To-Do List Application</h3>
-                <p>Built a simple task management application where users can add, edit, delete, and mark tasks as completed. The project demonstrates CRUD operations and local storage usage.</p>
+                <img src="assets/images/quiz.webp" alt="project imagee">
+                <h3>Quiz Application</h3>
+                <p>Built a simple quiz application where users can test their knowledge on various topics. The project
+                    includes multiple-choice questions, scoring mechanism, and a clean user interface.</p>
                 <div class="btn-group">
                     <div class="btn">Live Demo</div>
                     <div class="btn">Github Repo</div>
                 </div>
             </div>
+
+            <div class="project-card">
+                <img src="assets/images/res.png" alt="project imagee">
+                <h3>Restaurant Website</h3>
+                <p>Created a responsive website for a local restaurant, featuring a menu display, online reservation
+                    system, and contact information.</p>
+                <div class="btn-group">
+                    <div class="btn">Live Demo</div>
+                    <div class="btn">Github Repo</div>
+                </div>
+            </div>
+
         </div>
     </section>
 
     <section class="contact" id="contact">
-        <div class="input-box">
-            <h2 class="section-title">Contact Me</h2>
-            <div class="input">
-                <input type="text" placeholder="example@email.com">
-                <i class="fa-solid fa-envelope"></i>
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="contact-container">
+
+            <div class="contact-info">
+
+                <h3>Let's Connect!</h3>
+
+                <p>
+                    I'm currently looking for internship opportunities and enjoy
+                    collaborating on web development projects. Feel free to reach
+                    out through email or connect with me on GitHub and LinkedIn.
+                </p>
+
+                <div class="contact-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <a href="mailto:jalakamakshaya2006@gmail.com">
+                        jalakamakshaya2006@gmail.com
+                    </a>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fa-brands fa-github"></i>
+                    <a href="https://github.com/akshaya-j16" target="_blank">
+                        github.com/akshaya-j16
+                    </a>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fa-brands fa-linkedin"></i>
+                    <a href="https://linkedin.com/in/jalakam-akshaya-84a863324" target="_blank">
+                        LinkedIn Profile
+                    </a>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Tirupati, Andhra Pradesh</span>
+                </div>
+
             </div>
-            <div class="btn">Submit</div>
+
+            <form class="contact-form">
+
+                <input type="text" placeholder="Your Name" required>
+
+                <input type="email" placeholder="Your Email" required>
+
+                <textarea placeholder="Your Message" rows="6" required></textarea>
+
+                <button type="submit" class="btn">
+                    Send Message
+                </button>
+
+            </form>
+
         </div>
+
     </section>
 
     <footer>
@@ -163,4 +239,5 @@
 
     <script src="script.js"></script>
 </body>
+
 </html>
