@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    
+    <header class="header">
+        <a href="#" class="logo"><span>Jalakam Akshaya</span></a>
+
+        <ul class="nav-links">
+            <li>
+                <a href="#about">About</a>
+            </li>
+            <li>
+                <a href="#skills">Skills</a>
+            </li>
+            <li>
+                <a href="#projects">Projects</a>
+            </li>
+            <li>
+                <a href="#contact">Contacts</a>
+            </li>
+
+        </ul>
+        <i class="fa-solid fa-bars" id="menu-icon"></i>
+        <a class="visit-btn" href="https://github.com/" target="_blank" rel="noopener noreferrer">Visit Github</a>
+
+    </header>
+
+    <!-- About section  -->
+    <section id="about" class="about">
+        <div class="about-container">
+            <img src="icon.webp" alt="">
+            <div class="info-box">
+
+                <div class="text">
+                    <h3>Hi, I'm</h3>
+                    <h1>Jalakam Akshaya</h1>
+                    <span>Frontend Developer</span>
+                </div>
+
+                <div class="btn-group">
+                    <a class="btn" href="resume.pdf" download>Download Resume</a>
+                    <a class="btn" href="#contact">Contact</a>
+                </div>
+
+                <div class="socials">
+                    <i class="fa-brands fa-github"></i>
+                    <i class="fa-brands fa-linkedin"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skills-grid">
+            <div class="skill-card">
+                <i class="fa-brands fa-html5"></i>
+                <h3>HTML & CSS</h3>
+                <p>Building responsive layouts and polished interfaces with modern styling techniques.</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fa-brands fa-js"></i>
+                <h3>JavaScript</h3>
+                <p>Creating interactive components and smooth user experiences with clean logic.</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fa-brands fa-react"></i>
+                <h3>React</h3>
+                <p>Developing reusable UI components and dynamic front-end applications.</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fa-brands fa-java"></i>
+                <h3>Java</h3>
+                <p>Building reliable backend logic and object-oriented applications.</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+                <h3>Responsive Design</h3>
+                <p>Making websites look great on desktops, tablets, and mobile screens.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+
+        <h2 class="section-title">Recent Projects</h2>
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <img src="project1.png" alt="project imagee">
+                <h3>Tic-Tac-Toe Game</h3>
+                <p>Created a classic Tic-Tac-Toe game where two players can play in turns. The application includes winner detection, game reset functionality, and an interactive user interface.</p>
+                <div class="btn-group">
+                    <div class="btn">Live Demo</div>
+                    <div class="btn">Github Repo</div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="project1.png" alt="project imagee">
+                <h3>Weather Application</h3>
+                <p>Created a weather application that retrieves real-time weather information using a public API. Users can search for any city to view temperature, humidity, and weather conditions.</p>
+                <div class="btn-group">
+                    <div class="btn">Live Demo</div>
+                    <div class="btn">Github Repo</div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="project1.png" alt="project imagee">
+                <h3>To-Do List Application</h3>
+                <p>Built a simple task management application where users can add, edit, delete, and mark tasks as completed. The project demonstrates CRUD operations and local storage usage.</p>
+                <div class="btn-group">
+                    <div class="btn">Live Demo</div>
+                    <div class="btn">Github Repo</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="input-box">
+            <h2 class="section-title">Contact Me</h2>
+            <div class="input">
+                <input type="text" placeholder="example@email.com">
+                <i class="fa-solid fa-envelope"></i>
+            </div>
+            <div class="btn">Submit</div>
+        </div>
+    </section>
+
+    <footer>
+        <ul>
+            <li>
+                <a href="#about">About</a>
+            </li>
+            <li>
+                <a href="#skills">Skills</a>
+            </li>
+            <li>
+                <a href="#projects">Projects</a>
+            </li>
+            <li>
+                <a href="#contact">Contacts</a>
+            </li>
+        </ul>
+
+        <p class="copyright">© All rights reserved!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
